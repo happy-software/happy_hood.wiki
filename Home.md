@@ -1,3 +1,3 @@
 Welcome to the happy_hood wiki!
 
-[Bring a Hood online](https://github.com/hebron-george/happy_hood/wiki/Bringing-a-Hood-online)
+1. [Bring a Hood online](https://github.com/hebron-george/happy_hood/wiki/Bringing-a-Hood-online)
