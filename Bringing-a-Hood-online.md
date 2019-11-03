@@ -7,6 +7,7 @@ You can upload a neighborhood with an array of [houses that are well defined](#h
 \* required
 
 - `neighborhood_name`*
+- `zip_code`*
 - `houses`*
 
 ```
