@@ -10,7 +10,7 @@ You can upload a neighborhood with an array of [houses that are well defined](#h
 - `houses`*
 
 ```
-Rake::Task['upload_neighborhood'].execute(neighborhood_name, houses)
+Rake::Task['upload_neighborhood'].execute({neighborhood_name: neighborhood_name, neighborhood_zip_code: neighborhood_zip_code, neighborhood_data: houses})
 ```
 
 
